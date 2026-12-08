@@ -26,6 +26,7 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/logo-tl.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -122,6 +123,7 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
   <div class="ld-p ld-pl"></div>
   <div class="ld-p ld-pr"></div>
   <div class="ld-core">
+    <div class="ld-logo" aria-hidden="true"><img src="assets/logo-tl.png" width="450" height="205" alt="" fetchpriority="high"></div>
     <div class="wm wm-xl wm-light" aria-hidden="true">
       <span class="wm-in">
         <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
@@ -143,12 +145,15 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
 <!-- ============ HEADER ============ -->
 <header id="hdr" class="hdr">
   <div class="hdr-in">
-    <a class="wm wm-sm" href="#inicio" aria-label="Fletes y Mudanzas Lino, ir al inicio">
-      <span class="wm-in">
-        <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
-        <span class="wm-top">Fletes y Mudanzas</span>
-        <span class="wm-row"><span class="wm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="wm-lino">LINO</span></span>
+    <a class="hdr-brand" href="#inicio" aria-label="Fletes y Mudanzas Lino, ir al inicio">
+      <span class="wm wm-sm">
+        <span class="wm-in">
+          <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
+          <span class="wm-top">Fletes y Mudanzas</span>
+          <span class="wm-row"><span class="wm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="wm-lino">LINO</span></span>
+        </span>
       </span>
+      <span class="hdr-logo" aria-hidden="true"><img src="assets/logo-tl.png" width="450" height="205" alt=""></span>
     </a>
     <nav class="hdr-nav" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
