@@ -686,8 +686,8 @@ body.is-ready .hero .hv[data-hero] { transition-delay: .35s; }
 .foot { background: #040C28; color: #fff; padding: 56px 0 24px; }
 .foot-in { display: grid; gap: 28px; align-items: center; }
 .foot-brand { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
-.badge-logo { display: grid; place-items: center; width: 84px; height: 84px; background: #fff; border-radius: 20px; padding: 8px; }
-.badge-logo img { width: 100%; height: 100%; object-fit: contain; }
+.badge-logo { display: grid; place-items: center; height: 84px; background: #fff; border-radius: 20px; padding: 8px 12px; }
+.badge-logo img { display: block; width: auto; max-width: 100%; height: 68px; object-fit: contain; }
 .foot-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .92rem; color: rgba(255, 255, 255, .8); } .foot-nav a:hover { color: var(--green-b); }
 .to-top { display: inline-flex; align-items: center; gap: 10px; justify-self: start; padding: .7rem 1.1rem; border-radius: 999px; border: 1.5px solid rgba(255, 255, 255, .3); background: transparent; color: #fff; font-weight: 600; transition: background .3s, color .3s; }
 .to-top:hover { background: #fff; color: var(--deep); }
