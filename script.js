@@ -1,8 +1,10 @@
 /* ==========================================================
    FLETES Y MUDANZAS LINO — script.js
-   Única fuente del número de WhatsApp (con lada 52, sin signos):
+   Única fuente de los números de WhatsApp (con lada 52, sin signos).
+   Cada visitante queda asignado a uno de ellos (al azar, 50/50) y todos
+   los botones de la página usan ese mismo.
    ========================================================== */
-const WHATSAPP_NUMBER = "527775943908";
+const WHATSAPP_NUMBERS = ["527775943908", "527772740619"];
 
 (function () {
   'use strict';
@@ -15,7 +17,20 @@ const WHATSAPP_NUMBER = "527775943908";
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const clamp = (v, a, b) => Math.min(b === undefined ? 1 : b, Math.max(a === undefined ? 0 : a, v));
   const pad = (n) => String(n).padStart(2, '0');
-  const NUM = String(WHATSAPP_NUMBER || '').replace(/\D/g, '');
+  /* Reparto entre las dos líneas: el visitante queda con un número y lo conserva en su navegador,
+     así todos los botones (y sus próximas visitas) lo llevan con la misma persona. */
+  function pickWhatsApp() {
+    const list = WHATSAPP_NUMBERS.map((n) => String(n || '').replace(/\D/g, '')).filter(Boolean);
+    if (list.length < 2) return list[0] || '';
+    let i = NaN;
+    try { i = parseInt(localStorage.getItem('lino-wa'), 10); } catch (e) { /* sin storage */ }
+    if (!(i >= 0 && i < list.length)) {
+      i = Math.floor(Math.random() * list.length);
+      try { localStorage.setItem('lino-wa', String(i)); } catch (e) { /* sin storage */ }
+    }
+    return list[i];
+  }
+  const NUM = pickWhatsApp();
   const safe = (fn) => { try { fn(); } catch (e) { if (window.console) console.warn('[lino]', e); } };
 
   let vh = window.innerHeight;

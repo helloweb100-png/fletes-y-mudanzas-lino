@@ -61,6 +61,10 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
     {"@type":"City","name":"Emiliano Zapata"},
     {"@type":"City","name":"Xochitepec"},
     {"@type":"City","name":"Ciudad de México"},
+    {"@type":"City","name":"Toluca"},
+    {"@type":"City","name":"Puebla"},
+    {"@type":"City","name":"Monterrey"},
+    {"@type":"City","name":"Mérida"},
     {"@type":"Country","name":"México"}
   ],
   "paymentAccepted": "Efectivo, depósito, transferencia, Visa, Mastercard",
@@ -124,13 +128,6 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
   <div class="ld-p ld-pr"></div>
   <div class="ld-core">
     <div class="ld-logo" aria-hidden="true"><img src="assets/logo-tl.png" width="450" height="205" alt="" fetchpriority="high"></div>
-    <div class="wm wm-xl wm-light" aria-hidden="true">
-      <span class="wm-in">
-        <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
-        <span class="wm-top">Fletes y Mudanzas</span>
-        <span class="wm-row"><span class="wm-bars"><i></i><i></i><i></i><i></i></span><span class="wm-lino"><span class="ld-sweep">LINO</span></span></span>
-      </span>
-    </div>
     <div class="ld-track" aria-hidden="true">
       <span class="ld-road"></span>
       <svg class="ld-truck ic"><use href="#i-truck"/></svg>
@@ -146,14 +143,7 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
 <header id="hdr" class="hdr">
   <div class="hdr-in">
     <a class="hdr-brand" href="#inicio" aria-label="Fletes y Mudanzas Lino, ir al inicio">
-      <span class="wm wm-sm">
-        <span class="wm-in">
-          <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
-          <span class="wm-top">Fletes y Mudanzas</span>
-          <span class="wm-row"><span class="wm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="wm-lino">LINO</span></span>
-        </span>
-      </span>
-      <span class="hdr-logo" aria-hidden="true"><img src="assets/logo-tl.png" width="450" height="205" alt=""></span>
+      <span class="hdr-logo"><img src="assets/logo-tl.png" width="450" height="205" alt=""></span>
     </a>
     <nav class="hdr-nav" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
@@ -420,7 +410,7 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
     <p class="cov-t cov-t1"><span class="mono">03 · Cobertura</span><strong>Salimos de Cuernavaca.</strong></p>
     <p class="cov-t cov-t2"><strong>…y llegamos a toda la República.</strong></p>
 
-    <svg class="cov-map" viewBox="0 0 600 400" role="img" aria-label="Mapa de rutas desde Cuernavaca hacia Jiutepec, Temixco, Emiliano Zapata, Xochitepec, Ciudad de México y toda la República">
+    <svg class="cov-map" viewBox="0 0 600 400" role="img" aria-label="Mapa de rutas desde Cuernavaca hacia Jiutepec, Temixco, Emiliano Zapata, Xochitepec, Ciudad de México, Toluca, Puebla, Monterrey, Mérida y toda la República">
       <g class="rays">
         <path d="M300 230L40 40" pathLength="1"/><path d="M300 230L570 30" pathLength="1"/><path d="M300 230L20 300" pathLength="1"/><path d="M300 230L585 330" pathLength="1"/><path d="M300 230L300 395" pathLength="1"/>
       </g>
@@ -431,6 +421,10 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
         <path class="arc" d="M300 230Q380 190 420 185" pathLength="1"/>
         <path class="arc" d="M300 230Q290 300 325 345" pathLength="1"/>
         <path class="arc long" d="M300 230Q230 150 290 62" pathLength="1"/>
+        <path class="arc long" d="M300 230Q190 185 150 120" pathLength="1"/>
+        <path class="arc long" d="M300 230Q395 125 505 125" pathLength="1"/>
+        <path class="arc long" d="M300 230Q440 55 520 48" pathLength="1"/>
+        <path class="arc long" d="M300 230Q380 350 545 328" pathLength="1"/>
       </g>
       <g class="pulses">
         <path class="pulse" d="M300 230Q350 250 400 285" pathLength="1"/>
@@ -438,6 +432,10 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
         <path class="pulse" d="M300 230Q380 190 420 185" pathLength="1" style="animation-delay:-1.6s"/>
         <path class="pulse" d="M300 230Q290 300 325 345" pathLength="1" style="animation-delay:-2.4s"/>
         <path class="pulse" d="M300 230Q230 150 290 62" pathLength="1" style="animation-delay:-1.2s"/>
+        <path class="pulse" d="M300 230Q190 185 150 120" pathLength="1" style="animation-delay:-.4s"/>
+        <path class="pulse" d="M300 230Q395 125 505 125" pathLength="1" style="animation-delay:-2s"/>
+        <path class="pulse" d="M300 230Q440 55 520 48" pathLength="1" style="animation-delay:-2.8s"/>
+        <path class="pulse" d="M300 230Q380 350 545 328" pathLength="1" style="animation-delay:-2.2s"/>
       </g>
       <g class="nodes">
         <circle cx="400" cy="285" r="6"/><text x="410" y="304">Jiutepec</text>
@@ -445,6 +443,10 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
         <circle cx="420" cy="185" r="6"/><text x="430" y="182">E. Zapata</text>
         <circle cx="325" cy="345" r="6"/><text x="335" y="366">Xochitepec</text>
         <circle cx="290" cy="62" r="7"/><text x="302" y="58">CDMX</text>
+        <circle cx="150" cy="120" r="6"/><text x="150" y="104" text-anchor="middle">Toluca</text>
+        <circle cx="505" cy="125" r="6"/><text x="517" y="122">Puebla</text>
+        <circle cx="520" cy="48" r="6"/><text x="520" y="32" text-anchor="middle">Monterrey</text>
+        <circle cx="545" cy="328" r="6"/><text x="545" y="352" text-anchor="middle">Mérida</text>
       </g>
       <g class="origin"><circle class="o-ring" cx="300" cy="230" r="10"/><circle class="o-ring r2" cx="300" cy="230" r="10"/><circle class="o-dot" cx="300" cy="230" r="9"/><text x="300" y="262" text-anchor="middle">Cuernavaca</text></g>
     </svg>
@@ -765,13 +767,6 @@ setTimeout(function(){ if(!document.documentElement.classList.contains('ready'))
 <footer class="foot">
   <div class="wrap foot-in">
     <div class="foot-brand">
-      <a class="wm wm-md wm-light" href="#inicio" aria-label="Fletes y Mudanzas Lino, volver al inicio">
-        <span class="wm-in">
-          <svg class="wm-arc" viewBox="0 0 120 20" aria-hidden="true"><path d="M4 16Q60 -6 116 12"/></svg>
-          <span class="wm-top">Fletes y Mudanzas</span>
-          <span class="wm-row"><span class="wm-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="wm-lino">LINO</span></span>
-        </span>
-      </a>
       <span class="badge-logo"><img src="assets/logo-tl.png" width="450" height="205" loading="lazy" alt="Logo de TL Transportes Lino, transporte y logística"></span>
     </div>
     <nav class="foot-nav" aria-label="Pie de página">
